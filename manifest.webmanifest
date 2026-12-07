@@ -1,0 +1,25 @@
+{
+  "name": "Solhaug Service AS",
+  "short_name": "Solhaug",
+  "description": "Solhaug Service AS er en elektrobedrift på Lena som tar elektrisk installasjonsarbeid. Ring oss eller send en e-post om jobben du har.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c2410c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

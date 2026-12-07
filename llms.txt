@@ -1,0 +1,14 @@
+# Solhaug Service AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Lena
+- E-post: service@solhaugs.com
+- Telefon: 940 56 100
+
+## Tjenester
+
+- Elektrisk installasjon: Elektrisk installasjonsarbeid på Lena. Fortell oss hva du trenger, så ser vi på hvordan jobben kan gjøres.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
