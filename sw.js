@@ -1,5 +1,5 @@
 "use strict";
-const LAGER = "side-52a4e148";
+const LAGER = "side-fc2d3f5a";
 const FORHAND = ["./","./elektrisk-installasjon/","./icon.svg","./manifest.webmanifest","./pwa.js","./style.css"];
 
 self.addEventListener("install", (e) => {
